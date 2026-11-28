@@ -1,0 +1,12 @@
+# build output
+/obs-tailsampler
+/dist/
+
+# local config and env
+config.local.json
+.env
+
+# go test / coverage artifacts
+*.test
+*.out
+coverage.html
