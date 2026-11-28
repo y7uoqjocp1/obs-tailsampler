@@ -1,0 +1,11 @@
+{
+  "listen": ":4318",
+  "upstream": "http://localhost:4319/v1/traces",
+  "decision_wait": "2s",
+  "max_spans_per_trace": 2000,
+  "max_traces": 2000,
+  "sample_rate": 0.02,
+  "policies": [
+    {"name": "error_rate", "params": {"threshold": 0.1, "min_spans": 2}}
+  ]
+}
