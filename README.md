@@ -59,6 +59,12 @@ curl -s -X POST localhost:4318/v1/traces \
 `sample_rate` is the fallback for traces no policy selected. Any single keep
 vote from a policy keeps the trace.
 
+Policies compose, so a slow trace survives even when it has no errors:
+
+```json
+{"name": "latency", "params": {"min_ms": 500}}
+```
+
 ### Cost notes
 
 - **Memory**: roughly `max_traces` times the average buffered trace size. A
